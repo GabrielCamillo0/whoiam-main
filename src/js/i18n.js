@@ -11,9 +11,8 @@
       title: "GECE — Creator & Founder",
       metaDescription:
         "Hub de identidade creator-founder. Construindo sistemas de IA, experimentos e vida na internet.",
-      heroHeadline: "building things while figuring life out.",
+      heroHeadline: "construindo produtos e vivendo a vida",
       heroSubrole: "founder • creator • experiments",
-      heroOrigin: "🇧🇷 → 🇺🇸",
       sectionBuilding: "currently building",
       cardAiSecretaryTitle: "AI Secretary",
       cardAiSecretaryDesc: "assistente de voz com IA",
@@ -44,9 +43,8 @@
       title: "GECE — Creator & Founder",
       metaDescription:
         "Creator-founder identity hub. Building AI systems, experiments, and life in public.",
-      heroHeadline: "building things while figuring life out.",
+      heroHeadline: "building products and living life",
       heroSubrole: "founder • creator • experiments",
-      heroOrigin: "🇧🇷 → 🇺🇸",
       sectionBuilding: "currently building",
       cardAiSecretaryTitle: "AI Secretary",
       cardAiSecretaryDesc: "voice-first AI assistant",
