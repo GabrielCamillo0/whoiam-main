@@ -1,6 +1,5 @@
 /**
  * i18n - Bilingual support (PT-BR / EN)
- * Persists language in localStorage for consistency.
  */
 (function () {
   "use strict";
@@ -9,50 +8,68 @@
 
   const translations = {
     pt: {
-      title: "Gabriel Camillo │ Dev — Meus links e redes",
-      metaDescription: "Links para minhas redes sociais, YouTube, portfolio e Discord. Gabriel Camillo — Developer.",
-      role: "developer",
-      hardSkills: "Hard Skills",
-      aboutTitle: "Sobre mim",
-      aboutText: "Desenvolvedor apaixonado por tecnologia e criação de conteúdo. Aqui você encontra todos os meus links: redes sociais, YouTube, portfolio, Discord e muito mais. Sinta-se à vontade para me seguir e acompanhar o que estou construindo!",
-      moreAboutMe: "Mais sobre mim",
-      followOnTwitter: "Siga-me no Twitter (:",
-      meuYoutube: "Meu YouTube",
-      portfolioWebDev: "Portfolio Profissional",
-      serverDiscord: "Server Discord",
-      listeningTo: "Ando escutando...",
-      listeningTo2: "Outra playlist",
-      linksSection: "Todos os links",
+      title: "GECE — Creator & Founder",
+      metaDescription:
+        "Hub de identidade creator-founder. Construindo sistemas de IA, experimentos e vida na internet.",
+      heroHeadline: "building things while figuring life out.",
+      heroSubrole: "founder • creator • experiments",
+      heroOrigin: "🇧🇷 → 🇺🇸",
+      sectionBuilding: "currently building",
+      cardAiSecretaryTitle: "AI Secretary",
+      cardAiSecretaryDesc: "assistente de voz com IA",
+      cardGeceDevTitle: "GECE.DEV",
+      cardGeceDevDesc: "hub do founder & experimentos",
+      cardExperimentsTitle: "Experiments",
+      cardExperimentsDesc: "studio & side projects",
+      sectionEcosystem: "across the internet",
+      tiktokSoon: "tiktok — em breve",
+      sectionLifeLog: "life log",
+      lifeLog1: "construindo sistemas de IA",
+      lifeLog2: "testando tradução em tempo real",
+      lifeLog3: "documentando o processo",
+      lifeLog4: "refinando fluxos de creator",
+      quoteText: "criando o futuro.",
+      footerCopy: "GECE © 2026",
+      moreLinks: "mais links",
       linkYoutubeMain: "YouTube — ProdGece",
       linkSaaS: "Visa SaaS",
-      linkAiSecretary: "AI Secretary",
       linkTiktokMain: "TikTok — Music",
-      linkInstagramMain: "Instagram — Principal",
-      linkBeatstars: "Loja Beatstars",
+      linkBeatstars: "Beatstars",
+      serverDiscord: "Discord",
+      linkEmail: "Email",
       langPT: "PT",
       langEN: "EN",
     },
     en: {
-      title: "Gabriel Camillo │ Dev — My links & socials",
-      metaDescription: "Links to my socials, YouTube, portfolio and Discord. Gabriel Camillo — Developer.",
-      role: "developer",
-      hardSkills: "Hard Skills",
-      aboutTitle: "About me",
-      aboutText: "Developer passionate about tech and content creation. Here you'll find all my links: socials, YouTube, portfolio, Discord and more. Feel free to follow and see what I'm building!",
-      moreAboutMe: "More about me",
-      followOnTwitter: "Follow me on Twitter (:",
-      meuYoutube: "My YouTube",
-      portfolioWebDev: "Professional Portfolio",
-      serverDiscord: "Discord Server",
-      listeningTo: "Currently listening...",
-      listeningTo2: "Another playlist",
-      linksSection: "All links",
+      title: "GECE — Creator & Founder",
+      metaDescription:
+        "Creator-founder identity hub. Building AI systems, experiments, and life in public.",
+      heroHeadline: "building things while figuring life out.",
+      heroSubrole: "founder • creator • experiments",
+      heroOrigin: "🇧🇷 → 🇺🇸",
+      sectionBuilding: "currently building",
+      cardAiSecretaryTitle: "AI Secretary",
+      cardAiSecretaryDesc: "voice-first AI assistant",
+      cardGeceDevTitle: "GECE.DEV",
+      cardGeceDevDesc: "founder hub & experiments",
+      cardExperimentsTitle: "Experiments",
+      cardExperimentsDesc: "studio & side projects",
+      sectionEcosystem: "across the internet",
+      tiktokSoon: "tiktok — soon",
+      sectionLifeLog: "life log",
+      lifeLog1: "building AI systems",
+      lifeLog2: "testing realtime translation",
+      lifeLog3: "documenting the process",
+      lifeLog4: "creator workflows",
+      quoteText: "creating the future.",
+      footerCopy: "GECE © 2026",
+      moreLinks: "more links",
       linkYoutubeMain: "YouTube — ProdGece",
       linkSaaS: "Visa SaaS",
-      linkAiSecretary: "AI Secretary",
       linkTiktokMain: "TikTok — Music",
-      linkInstagramMain: "Instagram — Main",
-      linkBeatstars: "Beatstars Store",
+      linkBeatstars: "Beatstars",
+      serverDiscord: "Discord",
+      linkEmail: "Email",
       langPT: "PT",
       langEN: "EN",
     },
@@ -74,15 +91,21 @@
         else el.textContent = text;
       }
     });
-    document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
-      var key = el.getAttribute("data-i18n-placeholder");
-      if (t(key)) el.placeholder = t(key);
-    });
     document.documentElement.lang = currentLang === "en" ? "en" : "pt-BR";
     var titleEl = document.querySelector("title");
     if (titleEl) titleEl.textContent = t("title");
     var metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute("content", t("metaDescription"));
+    var ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute("content", t("title"));
+    var ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc) ogDesc.setAttribute("content", t("metaDescription"));
+    var twTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twTitle) twTitle.setAttribute("content", t("title"));
+    var twDesc = document.querySelector('meta[name="twitter:description"]');
+    if (twDesc) twDesc.setAttribute("content", t("metaDescription"));
+
+    document.dispatchEvent(new CustomEvent("i18n:applied", { detail: { lang: currentLang } }));
   }
 
   function setLang(lang) {

@@ -1,1 +1,4 @@
 .vercel
+node_modules
+public/ai-generated/_magnific-test/
+public/ai-generated/_raw/

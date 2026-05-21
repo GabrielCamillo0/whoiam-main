@@ -1,0 +1,14 @@
+{
+  "name": "bio-gecesaas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "optimize:images": "node scripts/convert-to-webp.mjs",
+    "generate:fallbacks": "node scripts/generate-fallback-bg.mjs",
+    "magnific:test": "node scripts/magnific-test.mjs",
+    "magnific:generate": "node scripts/generate-magnific-assets.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5"
+  }
+}
