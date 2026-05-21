@@ -1,0 +1,7 @@
+node_modules
+.git
+scripts
+MAGNIFIC.md
+package-lock.json
+public/ai-generated/_raw
+public/ai-generated/_magnific-test
