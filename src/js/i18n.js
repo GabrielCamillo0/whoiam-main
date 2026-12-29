@@ -10,7 +10,7 @@
     pt: {
       title: "GECE — Creator & Founder",
       metaDescription:
-        "Hub de identidade creator-founder. Construindo sistemas de IA, experimentos e vida na internet.",
+        "GECE — creator e founder. Sistemas de IA, experimentos e trabalho em público. Links para o studio, AI Secretary e perfis sociais.",
       heroHeadline: "construindo produtos e vivendo a vida",
       heroSubrole: "founder • creator • experiments",
       sectionBuilding: "currently building",
@@ -42,7 +42,7 @@
     en: {
       title: "GECE — Creator & Founder",
       metaDescription:
-        "Creator-founder identity hub. Building AI systems, experiments, and life in public.",
+        "GECE — creator and founder. AI systems, experiments and work in public. Links to studio, AI Secretary and social profiles.",
       heroHeadline: "building products and living life",
       heroSubrole: "founder • creator • experiments",
       sectionBuilding: "currently building",
